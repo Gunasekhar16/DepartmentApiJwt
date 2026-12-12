@@ -1,0 +1,8 @@
+.git/
+.github/
+target/
+.idea/
+*.iml
+.env
+*.md
+.DS_Store
