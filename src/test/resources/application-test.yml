@@ -1,0 +1,22 @@
+# Test-only settings. This JWT secret is not a production credential.
+spring:
+  datasource:
+    url: jdbc:h2:mem:departmentdb;MODE=MySQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+    database-platform: org.hibernate.dialect.H2Dialect
+
+app:
+  jwt:
+    secret: test-only-jwt-secret-do-not-use-in-prod-0123456789
+    expiration-ms: 3600000
+  admin:
+    username: admin
+    password: admin-password-123
+  security:
+    bcrypt-strength: 4
